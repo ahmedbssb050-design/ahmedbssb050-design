@@ -1,29 +1,24 @@
-#  Home Lab Security & Research Toolkit
-### Mohammed Ahmed Alghurbani | UAE-based Cybersecurity Student
+# Hi, I'm Mohammed Ahmed Alghurbani 👋
 
-This repository serves as a centralized hub for my security research, custom-built tools, and documentation for my isolated hardware lab. 
+**Cybersecurity Intern @ CodeAlpha | BSc Cybersecurity Student**
+📍 Based in UAE | 🇦🇪 Native Arabic Speaker
 
-##  Lab Architecture
-My research environment is physically isolated to ensure safe execution of penetration testing exercises.
-* **Network:** Dedicated D-Link router for hardware-level segmentation.
-* **Primary Station:** HP Victus (Optimized for virtualization and low-level debugging).
-* **Environment:** Kali Linux (Attack), Windows Server (Target), and Ubuntu (Development).
+### 🛡️ About Me
+I am a dedicated Cybersecurity student at the University of West London (RAK) with a focus on network security, secure coding, and low-level programming. Currently, I'm gaining hands-on experience through my internship at CodeAlpha.
 
-##  Project Structure
-* `/tools/scanner.cpp`: A multi-threaded TCP port scanner built with modern C++.
-* `/tools/Encryptor.java`: An implementation of AES-GCM (AEAD) for secure data handling.
-* `/asm/system_call.asm`: Low-level x86 Assembly demonstrating direct Linux kernel interaction.
+### 🚀 Featured Projects (From my CV)
+* **[Network Sniffer](https://github.com/ahmedbssb050-design/CodeAlpha_Sniffer):** Packet capture and protocol analysis tool.
+* **[Secure Coding Review](https://github.com/ahmedbssb050-design/SecureCoding-CodeAlpha):** Vulnerability assessment and code hardening.
+* **[Home-Lab-Security-Toolkit](https://github.com/ahmedbssb050-design/Home-Lab-Security-Environment):** C++ Port Scanner, Java AES-GCM Encryptor, and x86 Assembly scripts.
+* **[Phishing Awareness](https://github.com/ahmedbssb050-design/Phishing-Awareness-Training-CodeAlpha):** Social engineering simulation and training.
 
-##  Featured Tools
+### 🛠️ Technical Toolkit
+* **Languages:** Java, x86 Assembly, C++, SQL
+* **Security:** Kali Linux, Network Monitoring, Encryption (AES-GCM)
 
-### 1. Modern C++ Port Scanner
-Located in `/tools/`, this utility demonstrates socket programming and network reconnaissance. It is designed to identify open services on my internal lab targets.
+### 📜 Certifications
+* Mastercard Cybersecurity Job Simulation
+* Vista Equity Partners - AI in Action
+* EY Technology Risk Virtual Job Simulation
 
-### 2. Java Secure Data Handler
-Implementation of **AES-256 in GCM mode**. Unlike standard CBC, this provides both confidentiality and data integrity (AEAD), reflecting modern cryptographic best practices for 2026.
-
-### 3. x86 Assembly System Calls
-A demonstration of low-level proficiency, using direct syscalls to communicate with the CPU/Kernel, bypassing standard C libraries.
-
----
-*Disclaimer: This repository is for educational and ethical research purposes only. All tools are tested within a strictly isolated and authorized environment.*
+📫 **Find me on LinkedIn:** [https://www.linkedin.com/in/mohammed-alghurbani/]
